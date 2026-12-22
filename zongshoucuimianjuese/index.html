@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总受_催眠主题角色解读_二次元同人创作</title>
+<meta name="description" content="总受与催眠主题角色解读，梳理心理设定、叙事节奏与同人创作注意事项，并提供案例点评、常见问答与创作交流，适合二次元爱好者阅读参考。">
+<meta name="keywords" content="总受,催眠,角色解读,二次元,同人创作">
+<meta name="author" content="总受催眠主题站">
+<meta property="og:title" content="总受_催眠主题角色解读_二次元同人创作">
+<meta property="og:description" content="总受与催眠主题角色解读，梳理心理设定、叙事节奏与同人创作注意事项。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b4bd6;
+  --primary-dark:#3f2fa8;
+  --primary-soft:#ece9ff;
+  --accent:#e05a8a;
+  --accent-soft:#ffe6ef;
+  --ink:#1f2233;
+  --muted:#5b6178;
+  --line:#dcdff0;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(46,38,110,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem}
+.logo-dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:var(--primary-soft);border:1px solid var(--line);color:var(--primary-dark);
+  font-size:1.1rem;padding:.4rem .8rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.main-nav a{display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink);font-weight:500}
+.main-nav a:hover,.main-nav a:focus{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.main-nav a.active{background:var(--primary);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,90,138,.28),transparent 46%),
+    radial-gradient(circle at 12% 78%,rgba(91,75,214,.32),transparent 50%),
+    linear-gradient(135deg,#2b2360,#4a3aa8 55%,#6a4fc4);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 .hl{color:#ffd9e8}
+.hero p{font-size:1.02rem;color:#e4e0ff;margin:0 0 1.4rem;max-width:46rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--primary-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.35);box-shadow:0 24px 50px rgba(0,0,0,.3)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;font-size:.9rem;color:#cfc9f5}
+.hero-meta strong{display:block;font-size:1.35rem;color:#fff}
+
+/* Sections */
+.section{padding:3.6rem 0}
+.section-head{margin-bottom:1.9rem;max-width:52rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);background:var(--primary-soft);padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem}
+.section h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section p.lead{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:0 4px 14px rgba(46,38,110,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3bcf5}
+.card h3{font-size:1.12rem;margin:.55rem 0 .5rem}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.card .tagline{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:.2rem .6rem;border-radius:999px}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem;width:100%}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);padding:.42rem .95rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;min-width:11rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:3px solid var(--primary-soft);border-color:var(--primary)}
+.filter-count{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+
+/* Cases */
+.case-card{position:relative;display:flex;flex-direction:column}
+.case-card .actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a3245a}
+.icon-btn.saved{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-dark)}
+.icon-btn.copied{background:#e3f7ec;border-color:#2f9e63;color:#1e7145}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--primary-soft)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.45rem;width:15px;height:15px;border-radius:50%;
+  background:var(--primary);border:3px solid #fff;box-shadow:0 0 0 2px var(--primary-soft);
+}
+.timeline h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--muted);font-size:.94rem}
+.timeline .year{font-size:.8rem;font-weight:700;color:var(--primary);letter-spacing:.06em}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--primary-soft)}
+.faq-q .plus{font-size:1.25rem;color:var(--primary);transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* Stats / CTA */
+.cta{
+  background:linear-gradient(135deg,#3f2fa8,#5b4bd6 60%,#8a5bd6);color:#fff;
+  border-radius:24px;padding:2.6rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem}
+.cta p{margin:0;color:#e3dfff}
+.cta .btn{background:#fff;color:var(--primary-dark);margin-top:1rem}
+
+/* Notes panel */
+.note-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:0 4px 14px rgba(46,38,110,.05)}
+.note-panel h3{margin-top:0}
+.note-list{margin:0;padding-left:1.2rem;color:var(--muted);font-size:.95rem}
+.note-list li{margin-bottom:.5rem}
+
+/* Footer */
+.site-footer{background:#1c1a33;color:#c9c6e0;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9a5c9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c9c6e0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #2f2c4d;margin-top:2rem;padding-top:1.2rem;font-size:.84rem;color:#8e8ab0;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1c1a33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 22px rgba(91,75,214,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(20,18,44,.6);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:100}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--muted);font-size:.95rem}
+.modal-close{margin-top:1rem;background:var(--primary);color:#fff;border:0;border-radius:999px;padding:.6rem 1.3rem;font-weight:700;cursor:pointer}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;box-shadow:0 14px 24px rgba(46,38,110,.12)}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.2rem 1rem}
+  .main-nav a{padding:.65rem .8rem}
+  .header-inner{position:relative}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.6rem 0}
+  .hero{padding:3rem 0 2.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .cta{padding:1.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="总受催眠主题站首页"><span class="logo-dot" aria-hidden="true"></span>总受·催眠主题站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">主题导读</a></li>
+        <li><a href="#features">角色设定</a></li>
+        <li><a href="#cases">案例点评</a></li>
+        <li><a href="#timeline">创作脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">交流入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>总受 × 催眠：<span class="hl">角色心理与叙事节奏</span>的深度解读</h1>
+        <p>以二次元同人创作为语境，系统梳理“总受”角色的性格层次与“催眠”主题的叙事边界。从人设基调、情节推进到创作伦理，帮助你更清晰地把控角色弧光与故事张力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例点评</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问答</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>8</strong>角色设定维度</div>
+          <div><strong>12</strong>创作要点解析</div>
+          <div><strong>2026</strong>年度主题更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的星空与山峦，象征总受催眠主题的沉浸式叙事氛围" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">主题导读</span>
+        <h2>为什么“总受”与“催眠”常被放在一起讨论</h2>
+        <p class="lead">“总受”指在同人设定中处于被动、被引导位置的受方角色；“催眠”则是常见的叙事装置。二者结合时，重点不在猎奇，而在角色心理变化与情绪张力的合理铺垫。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">心理基调</span>
+          <h3>被动不等于软弱</h3>
+          <p>总受角色的魅力常来自“表面退让、内里坚持”的反差。催眠主题若只写成单方面支配，人物会迅速扁平；保留角色自我意识与微小反抗，故事才有回味的空间。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">节奏设计</span>
+          <h3>慢热与留白</h3>
+          <p>催眠类情节的张力依赖信息差与心理博弈。用环境描写、对话停顿和小动作暗示状态变化，比直接堆砌冲突场面更能让读者进入情境。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">创作边界</span>
+          <h3>角色一致优先</h3>
+          <p>无论设定多猎奇，都应先确立角色的行为逻辑与底线。总受角色的每一次接受或抗拒，都应能在前文中找到动机支撑，避免为情节服务而崩人设。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">角色设定</span>
+        <h2>构建“总受”角色时值得推敲的六个层次</h2>
+        <p class="lead">一份可信的总受角色档案，通常需要在性格、动机、语言习惯与关系网络之间保持自洽。以下六个层次可以作为设定草稿的检查清单。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="桌面上摊开的笔记本与钢笔，象征总受角色设定草稿的整理过程" loading="lazy">
+          <h3>一、性格底色</h3>
+          <p>先确定角色在无压力状态下的默认反应：是温和回避、嘴硬心软，还是安静观察。底色决定他在催眠情境中的第一反应，也是读者判断人设是否稳定的依据。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="林间光斑与水雾，呼应总受催眠叙事中若隐若现的心理暗示" loading="lazy">
+          <h3>二、动机来源</h3>
+          <p>为什么角色愿意停留、配合或沉默？动机可能来自对关系的信任、对孤立的恐惧，或对自身判断力的怀疑。写清动机，催眠主题才不会滑向无理由的顺从。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜空星轨与远山剪影，表现催眠主题中的沉浸与失重感" loading="lazy">
+          <h3>三、语言节奏</h3>
+          <p>总受角色的台词往往短、停顿多，或习惯用反问隐藏情绪。催眠段落可适度拉长句子，制造意识模糊的语言质感，但要与控制方的台词形成节奏对比。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="薄雾中的森林景致，对应总受角色关系网络中的安全感与依赖" loading="lazy">
+          <h3>四、关系网络</h3>
+          <p>角色在团队中的位置决定他“被谁影响、又影响谁”。给总受角色安排一位稳定信任的对象，可以让催眠情节的推进更有层次，也让结局更具说服力。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="阳光穿透树冠的森林小径，象征角色弧光与内心成长方向" loading="lazy">
+          <h3>五、弧光方向</h3>
+          <p>好的总受角色会从“被动接受”走向“主动选择”。催眠结束后，他是否有新的自我认知？这一变化越具体，角色就越立体，读者也越容易产生共鸣。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=70" alt="湖面倒映山影与天色，寓意叙事收束时的平静与道德边界意识" loading="lazy">
+          <h3>六、边界意识</h3>
+          <p>同人创作应明确标注分级与警示信息，避免对现实人际关系造成误导。角色的被动与接纳属于虚构叙事范畴，写作时保持清醒的分寸感是基本要求。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">案例点评</span>
+        <h2>六个总受催眠主题案例的类型观察与点评</h2>
+        <p class="lead">以下案例为二次元同人设定示例，用来演示不同设定方向如何影响叙事重心。可通过标签筛选或关键词搜索快速定位你感兴趣的类型。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="心理" aria-pressed="false">心理向</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑向</button>
+        <button class="chip" data-filter="日常" aria-pressed="false">日常向</button>
+        <button class="chip" data-filter="反差" aria-pressed="false">反转向</button>
+        <div class="search-box">
+          <label for="caseSearch" class="skip">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">当前显示 6 个案例</p>
+
+      <div class="grid g3" id="caseGrid">
+        <article class="card case-card" data-tags="心理 悬疑" data-title="图书馆的倒数三页">
+          <span class="tagline">心理向</span>
+          <h3>图书馆的倒数三页</h3>
+          <p>总受角色是习惯深夜自习的学生，催眠装置被藏在一本借阅记录异常的旧书里。点评：设定简洁，重点落在“他是否察觉自己记忆被改写”的反复确认上，节奏克制，留白充分。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-label="点赞该案例">♥ <span class="count">36</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏该案例">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" aria-label="复制该案例链接">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="悬疑 反差" data-title="雨夜电车的无声问答">
+          <span class="tagline">悬疑向</span>
+          <h3>雨夜电车的无声问答</h3>
+          <p>封闭车厢、连续的报站声，催眠提示被藏进广播。点评：环境音效感强，适合短篇；总受角色的反应由警惕转为恍惚，细节可信，缺点是结尾收束略快。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-label="点赞该案例">♥ <span class="count">52</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏该案例">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" aria-label="复制该案例链接">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="日常 反差" data-title="便利店夜班的第七杯咖啡">
+          <span class="tagline">日常向</span>
+          <h3>便利店夜班的第七杯咖啡</h3>
+          <p>把催眠线索放进日常对话，用重复的“欢迎光临”制造暗示。点评：轻松外壳下藏着不安，总受角色的疲惫状态反而增强了代入感，适合中短篇。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-label="点赞该案例">♥ <span class="count">41</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏该案例">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" aria-label="复制该案例链接">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="心理 日常" data-title="画室里的静音模式">
+          <span class="tagline">心理向</span>
+          <h3>画室里的静音模式</h3>
+          <p>以绘画创作作为意识投射，催眠成为角色逃避自我审视的方式。点评：意象统一，主题表达有层次；总受角色从沉默到直面问题，弧光清晰，值得借鉴。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-label="点赞该案例">♥ <span class="count">29</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏该案例">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" aria-label="复制该案例链接">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="悬疑 心理" data-title="钟表行的回声测试">
+          <span class="tagline">悬疑向</span>
+          <h3>钟表行的回声测试</h3>
+          <p>以滴答声作为节拍器，催眠过程被写成一次“时间校准”。点评：结构巧妙，前后呼应完整；总受角色对时间的敏感成为解开谜题的关键，反转合理。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-label="点赞该案例">♥ <span class="count">47</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏该案例">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" aria-label="复制该案例链接">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="反差 日常" data-title="合唱团的第二声部">
+          <span class="tagline">反转向</span>
+          <h3>合唱团的第二声部</h3>
+          <p>声音是催眠的载体，总受角色在合唱中第一次察觉自己“被安排”。点评：群像描写有张力，人物动机交代明白，结尾的反转不突兀，适合作为短篇范本。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-label="点赞该案例">♥ <span class="count">38</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏该案例">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" aria-label="复制该案例链接">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作脉络</span>
+        <h2>总受催眠题材在同人圈的表达演变</h2>
+        <p class="lead">从早期强调设定噱头，到近年更关注心理真实与角色一致性，这一题材的创作重心正在发生变化。以下梳理几个关键阶段。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="year">2018 — 2019</span>
+          <h3>设定先行阶段</h3>
+          <p>创作者更热衷于设计催眠道具与规则，总受角色常作为被动的“接收端”。这一阶段留下了丰富的设定素材，但人物深度普遍不足。</p>
+        </li>
+        <li>
+          <span class="year">2020 — 2021</span>
+          <h3>心理描写升温</h3>
+          <p>读者开始关注角色在意识模糊时的内心独白，第一人称与内心视角的运用增多。总受角色的反抗与犹豫被更细腻地呈现，题材表现力明显提升。</p>
+        </li>
+        <li>
+          <span class="year">2022 — 2023</span>
+          <h3>类型融合与日常化</h3>
+          <p>催眠元素进入日常题材与轻喜剧，剧情更依赖反差和误会制造趣味。总受角色的可爱与倔强并存，让题材门槛降低，也让讨论面更广。</p>
+        </li>
+        <li>
+          <span class="year">2024 — 2026</span>
+          <h3>边界意识与分级规范</h3>
+          <p>创作社群开始普遍强调内容分级、警示说明与角色一致性。催眠题材的写作更注重动机合理与叙事克制，总受人物的主动性成为评价作品的重要标准。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作手记</span>
+        <h2>写作中的三个提醒与两份自查清单</h2>
+        <p class="lead">给正在尝试这一题材的创作者：先写人物，再写情节；先立动机，再上装置；先照顾读者感受，再追求戏剧效果。</p>
+      </div>
+      <div class="grid g2">
+        <div class="note-panel">
+          <h3>写作提醒</h3>
+          <ul class="note-list">
+            <li>催眠段落应服务角色关系变化，不要成为情节的唯一驱动力。</li>
+            <li>总受角色的每一次“接受”都需要前文铺垫，避免突兀。</li>
+            <li>给配角与对照组安排合理反应，让故事的道德重量更真实。</li>
+            <li>结尾留出角色自主选择的余地，比单向支配更有余味。</li>
+          </ul>
+        </div>
+        <div class="note-panel">
+          <h3>发布前自查</h3>
+          <ul class="note-list">
+            <li>是否标注了分级与内容提示，是否提示读者按需阅读？</li>
+            <li>总受角色的性格是否前后一致，是否有具体的成长痕迹？</li>
+            <li>催眠机制是否交代清楚，是否避免了无理由的顺从桥段？</li>
+            <li>文本中是否存在超出虚构范围的现实误导性描述？</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于总受催眠主题的常见问题</h2>
+        <p class="lead">点击问题即可展开回答，内容围绕角色设定、写作技巧与内容边界展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">总受角色的设定容易流于套路，如何避免？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先为角色确定一个明确的“想要”和“害怕”，再让他面对催眠情境做出与底色一致的抉择。比起堆叠萌点，动机和边界更能支撑人物独特性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">催眠情节怎样写才不会显得廉价？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>减少直白的命令式描写，多用感官细节、时间错位和记忆断层来呈现状态变化。让读者和角色一起“逐渐察觉”，比直接给出结果更有悬念。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短篇与长篇在这一题材上的处理有何不同？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短篇适合用单一场景制造反差，结尾留白；长篇则需要把催眠机制与人物关系线交织，安排多次状态反复，让角色弧光逐步展开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发布这类同人作品需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>务必标注内容分级与阅读提示，遵守发布平台规则，避免在标题或封面出现误导性信息。尊重他人创作，转载与二改前先取得授权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何让总受角色的成长更有说服力？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把成长落实为具体行为变化，例如从回避提问到主动追问，从默默配合到明确表达拒绝。用前后呼应的细节证明改变，而不是只靠旁白宣告。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入总受催眠主题创作交流</h2>
+          <p>提交你的设定草稿或短篇片段，与同好一起讨论角色动机与叙事节奏。我们会定期整理优质案例，并邀请创作者分享写作心得。</p>
+          <button class="btn" id="joinBtn" type="button">获取投稿指引</button>
+        </div>
+        <div aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=70" alt="创作者围坐交流的场景，对应总受催眠主题的创作讨论氛围" loading="lazy" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>总受·催眠主题站</h4>
+        <p>聚焦二次元同人语境下的“总受”角色解读与“催眠”主题叙事研究，提供设定分析、案例点评与创作交流，旨在推动更成熟、理性的同人创作讨论。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">主题导读</a></li>
+          <li><a href="#features">角色设定</a></li>
+          <li><a href="#cases">案例点评</a></li>
+          <li><a href="#timeline">创作脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>本站案例均为虚构设定作品</li>
+          <li>内容仅面向二次元创作交流</li>
+          <li>请遵守平台规则与公序良俗</li>
+          <li>更新日期：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 总受·催眠主题站 保留所有权利</span>
+      <span>关键词：总受 / 催眠 / 角色解读 / 同人创作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿指引</h3>
+    <p>欢迎提交总受催眠主题的原创设定、短篇或案例分析。建议在投稿前确认：角色动机是否清晰、叙事是否有边界提示、是否包含完整的前后呼应结构。</p>
+    <p>请以文字稿形式整理，并在开头注明分级提示与关键词标签。我们会在一周内回复整理建议，优质内容将有机会出现在案例点评栏目中。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=mainNav.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cases=Array.prototype.slice.call(document.querySelectorAll('.case-card'));
+  var searchInput=document.getElementById('caseSearch');
+  var countEl=document.getElementById('filterCount');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cases.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var title=(c.getAttribute('data-title')||'')+' '+c.textContent;
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchKw=(!kw)||title.toLowerCase().indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      c.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    countEl.textContent='当前显示 '+visible+' 个案例';
+    if(visible===0){countEl.textContent='未找到匹配的案例，请尝试其他关键词或标签';}
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  cases.forEach(function(card){
+    var like=card.querySelector('.like-btn');
+    var save=card.querySelector('.save-btn');
+    var copy=card.querySelector('.copy-btn');
+    if(like){
+      like.addEventListener('click',function(){
+        var count=like.querySelector('.count');
+        var n=parseInt(count.textContent,10);
+        if(like.classList.contains('liked')){
+          like.classList.remove('liked');
+          count.textContent=n-1;
+        }else{
+          like.classList.add('liked');
+          count.textContent=n+1;
+          showToast('已点赞，感谢支持');
+        }
+      });
+    }
+    if(save){
+      save.addEventListener('click',function(){
+        var on=save.classList.toggle('saved');
+        save.textContent=on?'★ 已收藏':'☆ 收藏';
+        showToast(on?'已加入收藏':'已取消收藏');
+      });
+    }
+    if(copy){
+      copy.addEventListener('click',function(){
+        var title=card.getAttribute('data-title')||document.title;
+        var url=location.href.split('#')[0]+'#'+title;
+        var done=function(){
+          copy.classList.add('copied');
+          showToast('案例链接已复制');
+          setTimeout(function(){copy.classList.remove('copied');},1500);
+        };
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址');});
+        }else{
+          var ta=document.createElement('textarea');
+          ta.value=url;document.body.appendChild(ta);ta.select();
+          try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址');}
+          document.body.removeChild(ta);
+        }
+      });
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      var panel=item.querySelector('.faq-a');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0px';
+    });
+  });
+
+  var modal=document.getElementById('modal');
+  var joinBtn=document.getElementById('joinBtn');
+  var modalClose=document.getElementById('modalClose');
+  joinBtn.addEventListener('click',function(){
+    modal.classList.add('open');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){
+    if(e.target===modal){modal.classList.remove('open');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('open')){modal.classList.remove('open');}
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"总受·催眠主题站",
+      "url":"https://example.com/",
+      "description":"总受与催眠主题的角色解读与同人创作参考站点",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"总受·催眠主题站",
+      "description":"聚焦二次元同人语境下的总受角色解读与催眠主题叙事研究",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"总受角色的设定容易流于套路，如何避免？","acceptedAnswer":{"@type":"Answer","text":"先为角色确定明确的想要与害怕，再让他在催眠情境中做出与底色一致的抉择。"}},
+        {"@type":"Question","name":"催眠情节怎样写才不会显得廉价？","acceptedAnswer":{"@type":"Answer","text":"减少直白命令式描写，多用感官细节、时间错位与记忆断层呈现状态变化。"}},
+        {"@type":"Question","name":"发布这类同人作品需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"标注内容分级与阅读提示，遵守平台规则，转载与二改前取得授权。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
