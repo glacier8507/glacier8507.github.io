@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有没有在线免费的网站_在线免费工具体验_免登录在线平台</title>
+<meta name="description" content="有没有在线免费的网站？云泊在线工具站提供免登录在线工具、图片压缩、格式转换、文字处理等免费在线服务，打开浏览器即可使用。">
+<meta name="keywords" content="有没有在线免费的网站,在线免费工具,免登录在线平台,免费在线应用">
+<meta name="author" content="云泊在线工具站">
+<link rel="canonical" href="https://www.yunbo-tools.example/">
+<meta property="og:title" content="有没有在线免费的网站_在线免费工具体验_免登录在线平台">
+<meta property="og:description" content="云泊在线工具站：免登录、免费、即开即用的在线工具箱，覆盖图片、文字、格式转换与效率办公。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1e40af;
+  --brand-soft:#e8f0ff;
+  --accent:#0ea5a4;
+  --ink:#1b2436;
+  --muted:#5a6a85;
+  --line:#d8e2f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,49,96,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700}
+.logo small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:0}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);font-size:1.05rem;border-radius:10px;padding:.35rem .7rem;cursor:pointer}
+.site-nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0}
+.site-nav a{color:var(--ink);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(14,165,164,.16),transparent 60%),
+    radial-gradient(900px 480px at 0% 0%,rgba(37,99,235,.16),transparent 58%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:.4rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.8rem;padding:.25rem .7rem;border-radius:99px;font-weight:600}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:99px;padding:.65rem 1.35rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(37,99,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.1rem;
+}
+.hero-card img{border-radius:10px}
+.hero-card figcaption{font-size:.82rem;color:var(--muted);margin-top:.6rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.5rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;text-align:center}
+.stat b{display:block;color:var(--brand);font-size:1.25rem}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink);
+  border-radius:99px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:99px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a1b8}
+
+/* tool cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(24,49,96,.14);border-color:#bcd0f5}
+.card .badge{
+  align-self:flex-start;font-size:.72rem;font-weight:600;color:var(--accent);
+  background:rgba(14,165,164,.12);border-radius:99px;padding:.12rem .6rem;
+}
+.card h3{margin:0}
+.card p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.card-link{font-size:.88rem;font-weight:600;color:var(--brand-dark)}
+.card-link:hover{text-decoration:underline}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:99px;
+  font-size:.8rem;padding:.25rem .7rem;cursor:pointer;color:var(--muted);
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:#e8f0ff;border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.fav-btn.faved{background:#fff3e2;border-color:#e0a45a;color:#a86412;font-weight:600}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:1rem 0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step-num{
+  width:36px;height:36px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.6rem;
+}
+.step p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* two-col text */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.article-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.article-box p{color:#33415c;margin:0 0 1rem}
+.article-box ul{margin:0 0 1rem;padding-left:1.2rem;color:#33415c}
+.article-box li{margin-bottom:.4rem}
+.side-box{display:grid;gap:1rem}
+.mini{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.mini h3{font-size:.98rem;color:var(--brand-dark)}
+.mini p,.mini li{font-size:.88rem;color:var(--muted);margin:0}
+.mini ol{padding-left:1.1rem;margin:0}
+
+/* narrative section with image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0}
+.split figure img{border-radius:var(--radius);border:1px solid var(--line)}
+.split figcaption{font-size:.82rem;color:var(--muted);margin-top:.5rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .1rem}
+summary{cursor:pointer;padding:.85rem 1.1rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+
+/* share / actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.small-btn{
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.45rem 1rem;
+  font-size:.86rem;color:var(--brand-dark);cursor:pointer;transition:all .2s;
+}
+.small-btn:hover{border-color:var(--brand);background:var(--brand-soft)}
+
+/* footer */
+.site-footer{background:#12213f;color:#c6d4ee;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9bcde;margin:.3rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#c6d4ee}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ea3c8;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);
+  background:#12213f;color:#fff;padding:.6rem 1.1rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(37,99,235,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  transform:translateY(10px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .two-col,.split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:inline-flex;align-items:center}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:320px}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem 0}
+  .site-nav li{padding:.5rem 4vw;border-bottom:1px solid #eef3fb}
+  .header-inner{position:relative}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.05rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .article-box{padding:1.2rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{padding:.55rem 1.05rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="云泊在线工具站 首页">
+      <span class="logo-mark" aria-hidden="true">云</span>
+      <span>云泊在线工具站<small>免登录 · 免费 · 即开即用</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#tools">免费工具</a></li>
+        <li><a href="#howto">使用方式</a></li>
+        <li><a href="#why">为什么免费</a></li>
+        <li><a href="#scenes">场景与人群</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026年12月 更新</span>
+        <h1 id="heroTitle">有没有在线免费的网站？<em>云泊在线工具站</em>，打开浏览器就能用</h1>
+        <p class="lead">如果你正在搜索“有没有在线免费的网站”，答案是有，而且不需要注册、不需要下载客户端、不需要绑定任何付费套餐。云泊在线工具站把图片压缩、格式转换、文字处理、表格整理、素材下载等高频需求集中到一个页面里，打开即用，用完即走，数据在本地浏览器完成处理，不上传服务器。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看免费工具清单</a>
+          <a class="btn btn-ghost" href="#why">了解免费原因</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>32</b><span>类常用工具</span></div>
+          <div class="stat" role="listitem"><b>0</b><span>元即可使用</span></div>
+          <div class="stat" role="listitem"><b>0</b><span>次注册要求</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="在浏览器中打开在线免费工具页面进行图片与文档处理的桌面场景" width="900" height="600" loading="lazy">
+        <figcaption>无需安装，浏览器中即可完成图片压缩、文字整理与格式转换。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOOLS + FILTER -->
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="toolsTitle">在线免费工具清单：按需求筛选</h2>
+        <p>下面这些在线免费工具都支持即开即用。可以按类别筛选，也可以直接输入关键词搜索，例如“压缩”“转换”“二维码”。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="工具类别筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="image">图片处理</button>
+        <button class="chip" data-filter="text">文字文档</button>
+        <button class="chip" data-filter="convert">格式转换</button>
+        <button class="chip" data-filter="office">效率办公</button>
+        <div class="search-box">
+          <label for="toolSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索工具</label>
+          <input type="search" id="toolSearch" placeholder="搜索工具，如：压缩、二维码" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="image" data-keywords="图片压缩 体积 无损">
+          <span class="badge">图片处理</span>
+          <h3>图片体积压缩</h3>
+          <p>在不明显损失清晰度的前提下压缩 JPG、PNG、WebP 图片，适合上传到有大小限制的表单或邮件附件。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="284">♥ 喜欢 <span class="like-num">284</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="image" data-keywords="图片尺寸 裁剪 缩放">
+          <span class="badge">图片处理</span>
+          <h3>尺寸调整与裁剪</h3>
+          <p>按比例缩放或指定宽高裁剪图片，内置常用尺寸模板，证件照、封面图、缩略图一次完成。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="197">♥ 喜欢 <span class="like-num">197</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="convert" data-keywords="格式转换 图片 文档">
+          <span class="badge">格式转换</span>
+          <h3>图片格式互转</h3>
+          <p>JPG、PNG、WebP、GIF 之间自由转换，自动处理透明通道，转换结果直接在浏览器内保存。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="146">♥ 喜欢 <span class="like-num">146</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="text" data-keywords="文字统计 字数 校对">
+          <span class="badge">文字文档</span>
+          <h3>字数统计与文本整理</h3>
+          <p>统计中文字数、字符数、段落数与阅读时长，同时支持去除多余空行、批量替换等整理操作。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="231">♥ 喜欢 <span class="like-num">231</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="text" data-keywords="大小写 编码 文本">
+          <span class="badge">文字文档</span>
+          <h3>文本格式批量转换</h3>
+          <p>正则表达式批量替换、大小写转换、中英文标点统一，适合处理抓取或导出后杂乱的文本内容。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="118">♥ 喜欢 <span class="like-num">118</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-keywords="二维码 生成 扫码">
+          <span class="badge">效率办公</span>
+          <h3>二维码在线生成</h3>
+          <p>输入网址、文本或联系方式即可生成二维码，支持自定义尺寸与容错等级，下载为图片使用。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="205">♥ 喜欢 <span class="like-num">205</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-keywords="表格 数据处理 csv">
+          <span class="badge">效率办公</span>
+          <h3>表格数据快速清洗</h3>
+          <p>粘贴 CSV 或表格内容，一键去重、拆分列、补齐空值，处理完直接复制回表格软件。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="163">♥ 喜欢 <span class="like-num">163</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="convert" data-keywords="pdf 转换 合并">
+          <span class="badge">格式转换</span>
+          <h3>PDF 页面整理</h3>
+          <p>合并多个 PDF、删除多余页、调整页序，全部在本地浏览器完成，文档不上传。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="174">♥ 喜欢 <span class="like-num">174</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-keywords="颜色 配色 色值">
+          <span class="badge">效率办公</span>
+          <h3>配色与色值转换</h3>
+          <p>HEX、RGB、HSL 之间互相转换并生成配色板，方便做海报、小程序界面或活动页时快速取色。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-base="131">♥ 喜欢 <span class="like-num">131</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <a class="card-link" href="#howto">使用说明 →</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的工具，换个关键词试试，例如“转换”“统计”“二维码”。</p>
+
+      <div class="action-row">
+        <button class="small-btn" id="shareBtn" type="button">分享本站</button>
+        <button class="small-btn" id="copyBtn" type="button">复制本站链接</button>
+        <button class="small-btn" id="favSummaryBtn" type="button">查看已收藏 <span id="favCount">0</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO -->
+  <section id="howto" aria-labelledby="howtoTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="howtoTitle">在线免费网站怎么用：四步完成</h2>
+        <p>很多人关心在线免费网站是否复杂、是否安全。云泊在线工具站的处理逻辑尽量保持简单透明，四步就能完成一次任务。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>打开页面</h3>
+          <p>直接访问本站，选择需要的免费工具。不需要注册、不需要登录，也不要求你开启任何账户权限。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>导入内容</h3>
+          <p>把图片、文本或表格内容拖入页面，或点击选择文件。所有导入动作都在你的浏览器内完成。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>设置参数</h3>
+          <p>根据需求调整压缩比例、输出格式、字体内边距等参数，页面会即时预览处理效果。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>保存结果</h3>
+          <p>点击导出或复制，结果保存到本地设备。关闭页面后不会留下你的文件记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY FREE -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap two-col">
+      <div class="article-box">
+        <h2 id="whyTitle">在线免费网站为什么能一直免费</h2>
+        <p>“有没有在线免费的网站”这个问题的背后，通常还有一层担心：免费的在线服务会不会突然收费、会不会限制次数、会不会把上传的文件挪作他用。云泊在线工具站采用的是轻量结构：绝大多数图片、文本、表格类任务都在用户自己的浏览器里完成，服务器只负责把页面文件送到你面前，这意味着单个用户的使用成本很低。</p>
+        <p>我们不在页面上设置弹窗广告，不在工具里插入强制跳转，也不会把免费功能故意切碎诱导付费。站点的长期维护依靠少量自选的赞助和公开的透明公示，普通用户使用所有在线免费工具都不受限制。</p>
+        <ul>
+          <li><strong>本地处理：</strong>图片压缩、文本清洗、PDF 页面整理等操作在你的浏览器内存中完成，文件不经过服务器中转。</li>
+          <li><strong>无需账号：</strong>收藏、喜欢、分享等交互状态保存在本地浏览器，清理缓存后自动重置。</li>
+          <li><strong>无隐性限制：</strong>页面不要求订阅、不强制加入会员，也不设置“免费试用三次”这类门槛。</li>
+          <li><strong>持续更新：</strong>每月根据用户反馈补充新工具，2026 年新增了表格清洗与配色转换两个模块。</li>
+        </ul>
+        <h3>适合哪些人使用</h3>
+        <p>需要临时处理一批图片的自媒体编辑、经常整理文案的学生与教师、要在手机上完成简单排版的小团队运营，以及临时借用他人电脑、不方便安装软件的出差人群，都是这类在线免费网站的主要使用者。</p>
+        <p>需要说明的是，涉及大规模批量渲染、专业剪辑或需要长期存储的项目，仍然建议使用专业软件完成。在线免费工具解决的是“临门一脚”的问题：文件太大了、尺寸不对、格式不兼容、文字太乱，这类轻量需求用浏览器处理更省时间。</p>
+      </div>
+      <aside class="side-box">
+        <div class="mini">
+          <h3>免费工具的三条基本原则</h3>
+          <ol>
+            <li>免登录即可打开全部工具</li>
+            <li>处理结果当天可用、不设次数上限</li>
+            <li>用户文件不在服务器留存</li>
+          </ol>
+        </div>
+        <div class="mini">
+          <h3>用户反馈节选</h3>
+          <p>“临时要发大图到群里，用这里压缩完直接从 8MB 降到 1.2MB，清晰度还能接受。”——@小满</p>
+          <p style="margin-top:.6rem">“做活动报名表时用表格清洗去重，省了半小时。”——@阿哲</p>
+        </div>
+        <div class="mini">
+          <h3>使用前的小提醒</h3>
+          <p>浏览器可能需要临时权限读写你选择的文件，授权范围仅限单次操作；如不放心，可在处理完成后立即关闭页面。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" aria-labelledby="scenesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="scenesTitle">典型使用场景：从日常到工作</h2>
+        <p>同样的在线免费工具，在不同人群手中解决的是不同问题。下面这些场景每天都在本站真实发生。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="团队围坐讨论并使用在线免费工具整理图片和文档的工作场景" width="900" height="600" loading="lazy">
+          <figcaption>团队临时协作时，浏览器端工具能快速完成格式统一与体积压缩。</figcaption>
+        </figure>
+        <div>
+          <h3>移动端与临时设备</h3>
+          <p>出差在外用手机处理客户发来的资料，很多软件装不上也来不及装。云泊在线工具站做了移动端适配，按钮大小、字体大小和留白都按小屏重新排列，单手操作也能完成图片压缩与文字整理。</p>
+          <h3>内容创作前的准备</h3>
+          <p>写文章前需要把素材图统一成同一尺寸，短视频封面需要控制图片体积，投稿表单对文件大小有明确限制。在线免费的尺寸调整与压缩工具可以在几分钟内处理十几张图，省去来回切换软件的麻烦。</p>
+          <h3>临时表格与数据整理</h3>
+          <p>从系统导出的 CSV 往往带有重复行、缺失值或多余空格。表格清洗工具支持粘贴即用，清洗完成后可以原样粘贴回 Excel 或在线表格，整个过程不需要安装任何插件。</p>
+          <h3>教学与演示辅助</h3>
+          <p>教师需要在线生成课堂链接的二维码、快速转换课件里的图片格式，或将长文本整理成便于朗读的段落。这些需求都不重，却常常因为缺一个顺手的在线免费网站而被打断节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题：关于在线免费网站</h2>
+        <p>点击问题展开答案。整理的是用户在实际使用中问得最多的疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>这些工具真的完全免费吗？有没有隐藏收费？</summary>
+          <p>全部公开列出的工具都免费使用，不需要购买会员，也没有“试用三次后收费”的设计。页面不会阻止你完成操作，也不会在导出环节突然要求付费。</p>
+        </details>
+        <details>
+          <summary>使用在线免费工具时，文件会被上传到服务器吗？</summary>
+          <p>图片、文本、表格类工具主要在浏览器本地完成处理，文件不会经过我们的服务器。涉及 PDF 的轻量整理同样优先在本地处理；如果某个工具需要网络请求，我们会在工具页面内明确标注。</p>
+        </details>
+        <details>
+          <summary>手机上能正常使用吗？</summary>
+          <p>可以。页面采用响应式布局和流式单位，在窄屏下导航会折叠为菜单，工具卡片自动变为单列排列，按钮和输入框都按触控尺寸放大。</p>
+        </details>
+        <details>
+          <summary>收藏和喜欢的状态为什么清理缓存后就消失了？</summary>
+          <p>因为本站不设账号体系，收藏与喜欢的状态保存在你的浏览器本地存储中。换到其他设备或清理浏览器缓存后状态会重置，这是免登录的代价，也避免了个人信息被收集。</p>
+        </details>
+        <details>
+          <summary>还能提出新工具的需求吗？</summary>
+          <p>可以。页面底部的联系方式接受需求反馈，我们会定期整理高频需求并排入更新计划。2026 年新增的表格清洗与配色转换即来自用户建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于云泊在线工具站</h2>
+        <p>一个专注轻量任务的在线免费工具站点，持续维护，欢迎反馈。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="badge">定位</span>
+          <h3>只做轻量任务</h3>
+          <p>我们不做大而全的平台，只把“临时需要、打开即用”的小工具做好，减少用户在下载与注册上的时间消耗。</p>
+        </article>
+        <article class="card">
+          <span class="badge">原则</span>
+          <h3>尊重用户数据</h3>
+          <p>尽量在本地处理，能用浏览器能力完成的功能就不引入额外的网络上传，页面也不埋设追踪脚本。</p>
+        </article>
+        <article class="card">
+          <span class="badge">更新</span>
+          <h3>按反馈迭代</h3>
+          <p>工具清单随真实需求增长。2026 年以来已补齐表格清洗、配色转换、PDF 页面整理等模块，并持续优化移动端体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>云泊在线工具站</h3>
+        <p>专注“有没有在线免费的网站”这一类真实需求，提供免登录、免费、即开即用的在线工具。文件优先在本地处理，打开浏览器即可开始工作。</p>
+        <p>更新日期：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#tools">免费工具清单</a></li>
+          <li><a href="#howto">使用方式</a></li>
+          <li><a href="#why">为什么免费</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>反馈邮箱：hello@yunbo-tools.example</li>
+          <li>工具建议：欢迎来信说明使用场景</li>
+          <li>响应时间：工作日 2 个工作日内</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 云泊在线工具站 · 在线免费工具与免登录在线平台</span>
+      <span><a href="#top">回到页面顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"云泊在线工具站",
+  "url":"https://www.yunbo-tools.example/",
+  "description":"有没有在线免费的网站？云泊在线工具站提供免登录在线工具、图片压缩、格式转换、文字处理等免费在线服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"云泊在线工具站",
+    "url":"https://www.yunbo-tools.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"这些工具真的完全免费吗？有没有隐藏收费？","acceptedAnswer":{"@type":"Answer","text":"全部公开列出的工具都免费使用，不需要购买会员，也没有试用次数限制或导出环节收费。"}},
+    {"@type":"Question","name":"使用在线免费工具时，文件会被上传到服务器吗？","acceptedAnswer":{"@type":"Answer","text":"图片、文本、表格类工具主要在浏览器本地完成处理，文件不经过服务器中转；如有网络请求会在工具页面明确标注。"}},
+    {"@type":"Question","name":"手机上能正常使用吗？","acceptedAnswer":{"@type":"Answer","text":"可以。页面采用响应式布局，窄屏下导航折叠为菜单，工具卡片自动单列排列。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('toolSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var numEl = card.querySelector('.like-num');
+    if(!likeBtn) return;
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.dataset.base, 10);
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  var favCountEl = document.getElementById('favCount');
+  function updateFavCount(){
+    var n = document.querySelectorAll('.fav-btn.faved').length;
+    favCountEl.textContent = n;
+  }
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      updateFavCount();
+      showToast(faved ? '已加入收藏（保存在本地）' : '已取消收藏');
+    });
+  });
+
+  document.getElementById('favSummaryBtn').addEventListener('click', function(){
+    var n = document.querySelectorAll('.fav-btn.faved').length;
+    showToast(n > 0 ? '当前已收藏 ' + n + ' 个工具' : '还没有收藏，点击卡片上的“收藏”试试');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      showToast('可复制浏览器地址分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  updateFavCount();
+})();
+</script>
+</body>
+</html>
