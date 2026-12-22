@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄影作品_精选摄影作品集_摄影作品欣赏与创作分享</title>
+<meta name="description" content="摄影作品品牌官网，汇集精选摄影作品集、人像与风光摄影作品欣赏，分享摄影作品拍摄思路、器材选择与后期调色经验，助力摄影作品创作表达。">
+<meta name="keywords" content="摄影作品,摄影作品集,摄影作品欣赏,人像摄影作品,风光摄影作品">
+<meta name="author" content="光影纪摄影作品">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.guangyingji.example/photography-works">
+<meta property="og:type" content="website">
+<meta property="og:title" content="摄影作品_精选摄影作品集_摄影作品欣赏与创作分享">
+<meta property="og:description" content="摄影作品品牌官网，汇集精选摄影作品集、人像与风光摄影作品欣赏，分享摄影作品拍摄思路与后期调色经验。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "光影纪·摄影作品",
+  "url": "https://www.guangyingji.example/",
+  "logo": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?w=200&q=80",
+  "description": "专注于摄影作品创作、摄影作品集策划与摄影作品欣赏分享的影像品牌。",
+  "sameAs": ["https://www.weibo.example/guangyingji", "https://www.douyin.example/guangyingji"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "hello@guangyingji.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "光影纪·摄影作品",
+  "url": "https://www.guangyingji.example/photography-works",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.guangyingji.example/photography-works?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4e6b;
+  --brand-deep:#123449;
+  --accent:#d9814a;
+  --accent-soft:#f2c9ae;
+  --ink:#1d2430;
+  --ink-soft:#4b5666;
+  --line:#dce3ea;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,52,73,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* 顶部信息条 */
+.topbar{background:var(--brand-deep);color:#cfe2ee;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.35rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus,nav.main a.active{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer}
+.btn{display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;border-radius:999px;padding:.6rem 1.2rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--accent);transform:translateY(-2px);box-shadow:0 10px 20px rgba(217,129,74,.32);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid var(--brand);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff;text-decoration:none}
+
+/* Hero */
+.hero{position:relative;color:#f2f7fa;background:linear-gradient(120deg,#0f2c3d 0%,#1d4e6b 52%,#2c6a8a 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 22%,rgba(217,129,74,.35),transparent 55%)}
+.hero .wrap{position:relative;z-index:2;padding:4.2rem 0 3.6rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{font-size:1.05rem;color:#d7e6f0;max-width:38rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero .btn-ghost{border-color:#a9cdde;color:#eaf4fa}
+.hero .btn-ghost:hover,.hero .btn-ghost:focus{background:#eaf4fa;color:var(--brand-deep)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(6,24,36,.45);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:1rem;font-size:.85rem;background:linear-gradient(transparent,rgba(9,26,38,.85));color:#dcebf4}
+
+/* 数据条 */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{font-size:.8rem;letter-spacing:.22em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;color:var(--brand-deep);line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* 筛选 + 搜索 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:none;outline:none;font:inherit;font-size:.9rem;background:transparent;width:11rem;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--accent)}
+.filter-note{width:100%;font-size:.85rem;color:var(--ink-soft);min-height:1.2em}
+
+/* 作品网格 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden;background:#e6edf2}
+.card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{position:absolute;top:.7rem;left:.7rem;background:rgba(18,52,73,.86);color:#fff;font-size:.74rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.04em}
+.card .fav{position:absolute;top:.55rem;right:.55rem;background:rgba(255,255,255,.92);border:none;border-radius:999px;width:36px;height:36px;font-size:1rem;cursor:pointer;color:var(--brand);display:grid;place-items:center;transition:transform .18s ease,background .18s ease}
+.card .fav:hover{transform:scale(1.1)}
+.card .fav[aria-pressed="true"]{background:var(--accent);color:#fff}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep);line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#71808f;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{background:none;border:none;cursor:pointer;font:inherit;font-size:.84rem;color:var(--brand);display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .4rem;border-radius:8px}
+.like-btn:hover{background:#eaf2f7}
+.like-btn[aria-pressed="true"]{color:var(--accent);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+
+/* 关于/理念 */
+.intro{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.intro-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.intro-figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.intro h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);margin:.3rem 0 .8rem}
+.intro p{color:var(--ink-soft)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feature-list li{padding-left:1.7rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.feature-list li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.8rem;top:.15rem}
+
+/* 创作流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:border-color .2s ease,box-shadow .2s ease}
+.step:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.step .num{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent)}
+.step h3{margin:.45rem 0 .5rem;font-size:1.02rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.news{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.3rem}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.news h3{margin:.35rem 0 .45rem;font-size:1rem;color:var(--brand-deep);line-height:1.5}
+.news p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;font-size:.98rem;color:var(--brand-deep);padding:1rem 3rem 1rem 1.2rem;cursor:pointer;position:relative;display:block}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .2s ease}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft);display:none}
+.faq-a.open{display:block}
+
+/* CTA band */
+.cta-band{background:linear-gradient(115deg,var(--brand-deep),var(--brand) 65%,#2f7597);color:#eef6fb;border-radius:20px;padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .6rem;color:#fff}
+.cta-band p{margin:0;color:#d3e5f0;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{font:inherit;padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff}
+.cta-form input::placeholder{color:#bcd6e6}
+.cta-form button{border:none;background:var(--accent);color:#fff;font-weight:700;padding:.75rem 1rem;border-radius:10px;cursor:pointer;transition:background .18s ease}
+.cta-form button:hover{background:#c26f38}
+.form-msg{font-size:.85rem;color:var(--accent-soft);min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#0f2c3d;color:#a9c5d6;padding:3rem 0 1.5rem;margin-top:3.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#e6f1f8;font-size:.96rem;margin:0 0 .9rem;letter-spacing:.04em}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#a9c5d6}
+footer a:hover,footer a:focus{color:var(--accent-soft);text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#87a4b6}
+
+/* Toast & 弹窗 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(18,52,73,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:100}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--accent);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:3.2rem 0 2.8rem}
+  .hero-figure{max-width:520px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(18,52,73,.12);display:none;padding:.5rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:0 6%}
+  nav.main a{display:block;padding:.8rem 0;border-bottom:1px solid var(--line)}
+  .nav-actions .btn-primary{display:none}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .intro-grid{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:2rem 1.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.6rem 0}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.75rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>光影纪·摄影作品｜专注影像记录与视觉叙事</span>
+    <span>2026 年 12 月 · 全新摄影作品集上线</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="光影纪摄影作品 首页">
+      <span class="mark" aria-hidden="true">影</span>
+      <span>摄影作品</span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">作品集</a></li>
+        <li><a href="#about">创作理念</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-primary" type="button" id="shareTop">分享作品集</button>
+      <button class="toggle" type="button" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <span class="section-head kicker" style="display:inline-block;margin-bottom:.6rem">PHOTOGRAPHY WORKS</span>
+      <h1 id="hero-title">每一帧<em>摄影作品</em>，都是光影与时间的对话</h1>
+      <p class="lead">光影纪以摄影作品为核心，持续记录城市清晨的微光、山野黄昏的余温与人物眼底的真实情绪。我们相信优秀的摄影作品并不依赖昂贵的器材，而取决于观看世界的方式——从取景框的一次犹豫，到快门落下前的一次呼吸。这里汇集了八个主题系列、超过三百幅精选摄影作品，并有完整的拍摄思路与后期经验分享。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#gallery">浏览精选摄影作品</a>
+        <a class="btn btn-ghost" href="#about">了解创作理念</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=80" alt="清晨薄雾中的山林风光摄影作品，光线从树梢之间透出" loading="eager" width="900" height="1125">
+      <figcaption>系列《晨雾》· 山野风光摄影作品 · 2026 年秋季采集</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 数据 -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>320+</b><span>在线展示摄影作品</span></div>
+    <div class="stat"><b>8</b><span>主题摄影作品系列</span></div>
+    <div class="stat"><b>12</b><span>年连续拍摄实践</span></div>
+    <div class="stat"><b>46</b><span>城市与地域实地拍摄</span></div>
+  </div>
+</div>
+
+<!-- 作品集 -->
+<section id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">PORTFOLIO</span>
+      <h2 id="gallery-title">精选摄影作品集</h2>
+      <p>以下摄影作品按主题分类呈现，涵盖人像、风光、城市与静物。你可以通过标签筛选或输入关键词搜索，快速定位感兴趣的摄影作品，并收藏或点赞喜欢的画面。</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="摄影作品筛选">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" type="button" data-filter="人像" aria-pressed="false">人像</button>
+      <button class="chip" type="button" data-filter="风光" aria-pressed="false">风光</button>
+      <button class="chip" type="button" data-filter="城市" aria-pressed="false">城市</button>
+      <button class="chip" type="button" data-filter="静物" aria-pressed="false">静物</button>
+      <div class="search-box">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索摄影作品</label>
+        <input id="searchInput" type="search" placeholder="搜索摄影作品，如：夜景" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示 8 组精选摄影作品。</p>
+    </div>
+
+    <div class="grid" id="workGrid">
+
+      <article class="card" data-cat="人像" data-title="逆光少女肖像 胶片色调 人像摄影作品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&q=80" alt="逆光下的少女肖像摄影作品，发丝边缘被暖色光线勾勒" loading="lazy" width="800" height="600">
+          <span class="tag">人像</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏人像摄影作品《逆光少女》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《逆光少女》· 人像摄影作品</h3>
+          <p>傍晚六点的侧逆光是这张人像摄影作品的灵魂。模特微微侧身，让发丝受到轮廓光勾勒，面部保留柔和阴影。胶片模拟提升了暖调，肤质更加通透自然。</p>
+          <div class="card-meta">
+            <span>85mm · f/1.8 · 1/500s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="风光" data-title="雪山日出风光摄影作品 长曝光 高原">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="高原雪山日出风光摄影作品，金色阳光洒在雪峰之上" loading="lazy" width="800" height="600">
+          <span class="tag">风光</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏风光摄影作品《雪线之上》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《雪线之上》· 风光摄影作品</h3>
+          <p>为了这张风光摄影作品，我们在海拔四千米的垭口等待了三个清晨。日出前二十分钟的“蓝调时刻”与第一缕金光形成强烈色温反差，长曝光让云层呈现流动质感。</p>
+          <div class="card-meta">
+            <span>24mm · f/11 · 30s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">204</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="城市" data-title="雨夜霓虹街道 城市夜拍摄影作品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&q=80" alt="雨夜霓虹灯下的城市街道摄影作品，地面反射彩色灯光" loading="lazy" width="800" height="600">
+          <span class="tag">城市</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏城市摄影作品《雨夜霓虹》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《雨夜霓虹》· 城市摄影作品</h3>
+          <p>雨后的柏油路面是天然的反射板。这张城市摄影作品将机位压低到膝部高度，让霓虹招牌的倒影占据画面下半部，行人剪影则成为视觉锚点，营造出电影感。</p>
+          <div class="card-meta">
+            <span>35mm · f/2 · 1/125s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">176</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="静物" data-title="陶器与干花 静物摄影作品 侧光">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80" alt="侧光照射下的陶器与干花静物摄影作品，背景简约" loading="lazy" width="800" height="600">
+          <span class="tag">静物</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏静物摄影作品《器物的沉默》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《器物的沉默》· 静物摄影作品</h3>
+          <p>静物摄影作品最讲究布光。我们只用一扇窗的侧光加一块白色反光板，让陶器的釉面形成一个柔和的高光点。留白占据了画面三分之一，赋予器物呼吸感。</p>
+          <div class="card-meta">
+            <span>90mm · f/8 · 1/60s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">92</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="人像" data-title="街头纪实人像 环境肖像 黑白摄影作品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80" alt="街头纪实黑白人像摄影作品，老人坐在店铺门口" loading="lazy" width="800" height="600">
+          <span class="tag">人像</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏人像摄影作品《街角的注视》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《街角的注视》· 纪实人像摄影作品</h3>
+          <p>纪实类人像摄影作品需要耐心与尊重。在征得对方同意后，我们用一支 50mm 定焦接近到两米之内，保留环境信息。转为黑白后，皱纹与光影的层次更为突出。</p>
+          <div class="card-meta">
+            <span>50mm · f/2.8 · 1/250s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">143</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="风光" data-title="海岸长曝 海面如雾 风光摄影作品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1505144808419-1957a94ca61e?w=800&q=80" alt="长曝光拍摄的海岸风光摄影作品，海浪化作柔和雾气" loading="lazy" width="800" height="600">
+          <span class="tag">风光</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏风光摄影作品《潮间带》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《潮间带》· 海岸风光摄影作品</h3>
+          <p>这张海岸风光摄影作品使用 ND1000 减光镜配合 45 秒慢门，把翻涌的浪花抚平成丝绸般的雾面。前景礁石的纹理作为引导线，将视线带向远方的海平线。</p>
+          <div class="card-meta">
+            <span>16mm · f/13 · 45s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">188</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="城市" data-title="清晨地铁站 通勤剪影 城市摄影作品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80" alt="清晨城市天桥上的通勤者剪影摄影作品，光线穿透雾气" loading="lazy" width="800" height="600">
+          <span class="tag">城市</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏城市摄影作品《早班列车》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《早班列车》· 城市摄影作品</h3>
+          <p>清晨七点的城市自带冷色调滤镜。这张城市摄影作品采用高机位俯拍，等待通勤人流在逆光中形成整齐动线的那一刻按下快门，画面简洁而有节奏感。</p>
+          <div class="card-meta">
+            <span>70mm · f/4 · 1/320s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">115</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="静物" data-title="窗边咖啡与书 日系静物摄影作品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="窗边咖啡杯与摊开书本的日系静物摄影作品，光线柔和" loading="lazy" width="800" height="600">
+          <span class="tag">静物</span>
+          <button class="fav" type="button" aria-pressed="false" aria-label="收藏静物摄影作品《午后一刻》">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>《午后一刻》· 生活静物摄影作品</h3>
+          <p>日系静物摄影作品的关键在于低对比与自然光。我们选择正午偏后的窗光，让咖啡杯口的蒸汽在原位可见，同时用浅景深弱化背景杂物，突出温暖的生活气息。</p>
+          <div class="card-meta">
+            <span>35mm · f/2.2 · 1/200s</span>
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="count">167</span></button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyState" hidden>没有找到匹配的摄影作品，换个关键词试试，例如“人像”“风光”“夜景”。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 创作理念 -->
+<section id="about" class="intro" aria-labelledby="about-title">
+  <div class="wrap intro-grid">
+    <figure class="intro-figure">
+      <img src="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?w=900&q=80" alt="摄影师手持相机在日落时分拍摄摄影作品的工作场景" loading="lazy" width="900" height="720">
+    </figure>
+    <div>
+      <span class="kicker">PHILOSOPHY</span>
+      <h2 id="about-title">我们的摄影作品理念</h2>
+      <p>光影纪成立于 2014 年，从最初的一台二手相机与一本手写观察笔记开始，逐渐累积成今天体系化的摄影作品档案。我们坚持“先观察，后按快门”的工作方法：每一组摄影作品在正式拍摄前，都会经历场地踩点、光线时段推演与主题草图三个阶段。</p>
+      <p>在器材选择上，我们更看重镜头语言而非参数堆砌。人像摄影作品偏好 85mm 与 50mm 定焦带来的自然透视，风光摄影作品依赖可靠的广角变焦与稳定系统，城市纪实则以轻便机身换取机动性。后期处理强调还原现场感受，避免过度修饰，让摄影作品保留真实的光影痕迹。</p>
+      <ul class="feature-list">
+        <li>每组摄影作品均附带拍摄参数与光线记录，方便对照学习</li>
+        <li>坚持自然光与人造光结合，减少依赖极端后期</li>
+        <li>重视人物摄影作品中的沟通环节，以尊重换取真实表情</li>
+        <li>定期公开摄影作品原片与成片对照，分享调色思路</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 拍摄流程 -->
+<section id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">WORKFLOW</span>
+      <h2 id="process-title">一组摄影作品的诞生流程</h2>
+      <p>从沟通到交付，我们以标准化流程保证每组摄影作品的视觉统一与叙事完整，也让合作方清楚了解每个阶段的产出。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">STEP 01</span>
+        <h3>主题策划与踩点</h3>
+        <p>明确摄影作品的表达主题与用途，实地考察场地朝向、遮挡物与可用的自然光时段，输出拍摄时间表与备选机位。</p>
+      </div>
+      <div class="step">
+        <span class="num">STEP 02</span>
+        <h3>光线测试与试拍</h3>
+        <p>正式拍摄前进行小样试拍，确认色温、白平衡与曝光基准。人像摄影作品会提前与模特沟通动作松弛度与视线方向。</p>
+      </div>
+      <div class="step">
+        <span class="num">STEP 03</span>
+        <h3>现场拍摄与备份</h3>
+        <p>按分镜顺序推进，重要机位设置双卡备份。每完成一组摄影作品即时回看高光与对焦，确保素材完整性。</p>
+      </div>
+      <div class="step">
+        <span class="num">STEP 04</span>
+        <h3>选片与后期交付</h3>
+        <p>完成粗选、精修与统一色调三阶段处理，交付时附上摄影作品的参数说明与推荐使用尺寸，方便后续传播。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 影像动态 -->
+<section id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">JOURNAL</span>
+      <h2 id="news-title">摄影作品与影像动态</h2>
+      <p>记录拍摄背后的见闻、器材更新与线下活动信息，帮助关注摄影作品的朋友了解我们的最新进展。</p>
+    </div>
+    <div class="news-list">
+      <article class="news">
+        <time datetime="2026-11-28">2026-11-28</time>
+        <h3>冬季雪景摄影作品专题启动</h3>
+        <p>我们将在十二月前往北方林区，围绕雪后清晨的低光环境创作一组冬季风光摄影作品。专题重点记录雪面反光对曝光的影响，以及如何在高反差场景中保留雪地纹理。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-11-15">2026-11-15</time>
+        <h3>城市夜景摄影作品线上分享会回顾</h3>
+        <p>本期分享会围绕雨夜反光与霓虹色彩管理展开，现场演示了从原片到成片的调色流程。参与者在互动环节提交的十二组城市摄影作品，已整理收录进公开作品集。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-10-30">2026-10-30</time>
+        <h3>人像摄影作品自然光工作坊招募</h3>
+        <p>工作坊将在江边老仓库进行，重点练习侧逆光下的肤色控制与反光板补光。参与者需自带 50mm 或 85mm 镜头，并提前阅读我们提供的摄影作品光线笔记。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-10-08">2026-10-08</time>
+        <h3>《器物与日常》静物摄影作品系列上线</h3>
+        <p>本次上线六组静物摄影作品，覆盖陶瓷、织物与咖啡器具三类日常对象。每张画面均标注了光源方向与拍摄距离，适合作为静物布光的入门参考。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faq-title">关于摄影作品的常见问题</h2>
+      <p>整理合作方与摄影爱好者最常提出的问题，涵盖授权、器材与合作方式。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="true">网站上的摄影作品可以用于商业推广吗？</button>
+        <div class="faq-a open">站内展示的摄影作品默认用于欣赏与学习交流。如需用于商业推广，请联系页面底部的合作入口说明使用场景与投放渠道，我们会提供单独授权与高清原图。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">拍摄一组人像摄影作品一般需要多久？</button>
+        <div class="faq-a">常规单人像拍摄约两小时，包含沟通、试拍与正式拍摄；如需造型变化或场景切换，通常延长至三到四小时。纪实类人像摄影作品的时间更多花在场地的观察与等待上。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">风光摄影作品是否使用滤镜与后期合成？</button>
+        <div class="faq-a">我们会在现场使用偏振镜与渐变镜控制反差，长曝光类风光摄影作品会使用减光镜。后期以局部明暗调整和色彩微调为主，不对画面结构进行增删。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新手如何从摄影作品中学习构图？</button>
+        <div class="faq-a">建议先选定一个主题，例如城市或静物，连续观看二十幅同类摄影作品，记录主体位置、留白方向与光线来源；随后用同一场景复拍三次，对比差异即可明显提升。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">是否接受摄影作品投稿？</button>
+        <div class="faq-a">我们持续欢迎投稿，主题不限但要求画面真实、无过度修饰，并附上拍摄参数与简短思路说明。通过编辑审核后，作品会进入精选摄影作品集并标注来源。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="cta-title">订阅摄影作品更新与合作咨询</h2>
+        <p>留下邮箱，我们会在新的摄影作品集上线或线下活动开放时通知你。也可以直接联系合作团队，咨询人像、品牌与城市纪实的拍摄档期。</p>
+      </div>
+      <form class="cta-form" id="subscribeForm" novalidate>
+        <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+        <button type="submit">订阅摄影作品更新</button>
+        <p class="form-msg" id="formMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>光影纪·摄影作品</h3>
+        <p>以摄影作品记录真实光影，分享人像、风光、城市与静物的观看方式，提供摄影作品集策划与拍摄合作。</p>
+        <p style="margin-top:.8rem">合作邮箱：hello@guangyingji.example</p>
+      </div>
+      <div>
+        <h3>作品分类</h3>
+        <ul>
+          <li><a href="#gallery">人像摄影作品</a></li>
+          <li><a href="#gallery">风光摄影作品</a></li>
+          <li><a href="#gallery">城市摄影作品</a></li>
+          <li><a href="#gallery">静物摄影作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">创作理念</a></li>
+          <li><a href="#process">拍摄流程</a></li>
+          <li><a href="#news">影像动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与分享</h3>
+        <ul>
+          <li><a href="#top" id="copyLink">复制本页链接</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#gallery">回到精选作品</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 光影纪 摄影作品 版权所有</span>
+      <span>精选摄影作品集 · 摄影作品欣赏 · 摄影作品创作分享</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    var q = currentQuery.trim().toLowerCase();
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQuery = (q === '') || (title.indexOf(q) > -1);
+      var show = matchCat && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    if(visible === 0){
+      filterNote.textContent = '未找到匹配的摄影作品，请调整筛选条件或关键词。';
+    } else {
+      var label = currentFilter === 'all' ? '精选' : currentFilter;
+      filterNote.textContent = '当前展示 ' + visible + ' 组' + label + '摄影作品' + (q ? '，搜索词「' + currentQuery + '」' : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentQuery = searchInput.value || '';
+    applyFilter();
+    if(currentQuery.trim()){
+      toast('已按“' + currentQuery.trim() + '”筛选摄影作品');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ doSearch(); }
+    if(searchInput.value === ''){ currentQuery = ''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(pressed){
+        countEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        countEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        toast('已为这幅摄影作品点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '♡' : '♥';
+      toast(pressed ? '已取消收藏该摄影作品' : '已收藏该摄影作品');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        panel.classList.toggle('open', !expanded);
+      }
+    });
+  });
+
+  /* 分享 & 复制链接 */
+  function share(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'光影纪·摄影作品', text:'精选摄影作品集，一起来欣赏', url:url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，快分享摄影作品给别人吧');
+      }).catch(function(){ toast('请手动复制浏览器地址栏链接'); });
+    } else {
+      toast('请手动复制浏览器地址栏链接');
+    }
+  }
+  document.getElementById('shareTop').addEventListener('click', share);
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        toast('本页摄影作品链接已复制');
+      }).catch(function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      toast('复制失败，请手动复制地址栏');
+    }
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    formMsg.textContent = '订阅成功，后续摄影作品更新会发送至 ' + v;
+    emailInput.value = '';
+    toast('已成功订阅摄影作品更新');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var targets = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return {link:a, el:document.getElementById(id)};
+  }).filter(function(t){ return t.el; });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    targets.forEach(function(t){
+      if(t.el.offsetTop <= pos){ current = t; }
+    });
+    navLinks.forEach(function(a){ a.classList.remove('active'); });
+    if(current){ current.link.classList.add('active'); }
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
